@@ -24,18 +24,18 @@
 #define DEVICE_VER      0x0006
 #define MANUFACTURER    QMK
 #define PRODUCT         Proton C
-#define DESCRIPTION     A compact ortholinear keyboard
+#define DESCRIPTION     A Proton C custom build
 
 /* key matrix size */
 #define MATRIX_ROWS 1
-#define MATRIX_COLS 1
+#define MATRIX_COLS 26
 
 #define MATRIX_ROW_PINS { B9 }
-#define MATRIX_COL_PINS { B0 }
+#define MATRIX_COL_PINS { B0, B1, B2, B3, B4, B5, B6, B7, A10, A9, B15, B14, B13, B8, A0, A1, A2, A15, A8, A7, A6,  A13, A14, B12, B11, B10 }
 
 
 /* Debounce reduces chatter (unintended double-presses) - set 0 if debouncing is not needed */
-#define DEBOUNCE 6
+#define DEBOUNCE 80
 
 /* Mechanical locking support. Use KC_LCAP, KC_LNUM or KC_LSCR instead in keymap */
 //#define LOCKING_SUPPORT_ENABLE
